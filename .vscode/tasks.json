@@ -1,0 +1,29 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build main (debug)",
+            "type": "process",
+            "command": "clang++",
+            "args": [
+                "-std=c++20",
+                "-Wall",
+                "-Wextra",
+                "-I${workspaceFolder}/include",
+                "-O0",
+                "-g",
+                "${workspaceFolder}/src/main.cpp",
+                "-o",
+                "${workspaceFolder}/main_debug"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$gcc",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
